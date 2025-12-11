@@ -1,0 +1,80 @@
+What is a hyperparameter?
+
+A hyperparameter is a setting or configuration that you specify
+    *before* training a machine learning model. 
+    It controls the training process and model structure 
+    (for example: the number of clusters in K-Means, the learning rate,
+    the number of layers in a neural network). 
+    Hyperparameters are NOT learned by the algorithm, but are set by the user
+    and can greatly affect the model's performance.
+
+
+
+To install scikit-learn, run:
+pip install scikit-learn
+
+
+
+# 'pip install' and 'import' do very different things:
+#
+# - 'pip install' is a command you run in your system terminal (not in your Python code).
+#   It downloads and installs the specified package (like 'scikit-learn') from the Python Package Index (PyPI)
+#   into your Python environment, making it available to import in your scripts.
+#
+# - 'import' is a Python statement you write in your code to actually bring the installed package into your program
+#   so you can use its functions, classes, etc.
+#
+# Example:
+#   pip install scikit-learn     # Run this ONCE to install the package (in terminal or command prompt)
+#
+#   import sklearn               # Write this in your Python file to use scikit-learn library
+
+
+
+# Yes, when you write something like "import x as y" in Python, you are creating an alias (a nickname) for the module 'x'. 
+# After this, you can use 'y' in your code to refer to 'x'. 
+# For example:
+#
+#   import numpy as np   # 'np' now refers to the 'numpy' library
+#
+#   arr = np.array([1, 2, 3])  # Instead of writing numpy.array(...)
+#
+# This can make your code shorter and is commonly used for libraries with long names (like numpy as np, pandas as pd, matplotlib.pyplot as plt).
+
+
+
+
+
+# When you write "from x import y", you are importing 'y' directly from the module or package 'x'.
+# 
+# - 'y' can be a function, class, variable, or a submodule within 'x'.
+# - This does *not* always mean 'y' is a "sublibrary"; more often it is just something defined in 'x'.
+#
+# Example:
+#   from sklearn.cluster import KMeans
+#
+# Here, 'KMeans' is a class defined inside the 'sklearn.cluster' module. 
+# After importing, you can use 'KMeans' directly in your code.
+#
+# In summary:
+#   - "import x" brings in the whole module/package and you access stuff as x.something.
+#   - "from x import y" brings in just 'y' from 'x', and you can use 'y' directly.
+#   - Sometimes 'y' is a submodule (itself a module in a package), but often it is a class or function.
+
+
+# Exactly! When you use "from x import y", you make 'y' available directly in your code, so you can call its methods or create objects without prefixing with the full module path.
+#
+# For example, with "from sklearn.cluster import KMeans", you just write:
+#   kmeans = KMeans()
+# instead of:
+#   kmeans = sklearn.cluster.KMeans()
+#
+# It keeps your code cleaner and shorter, especially for commonly used classes or functions.
+//
+
+
+
+
+
+
+

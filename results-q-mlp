@@ -1,0 +1,62 @@
+Experiment configuration:
+  Learning Rates: [0.1, 0.01, 0.001]
+  Epochs: [5, 10, 50]
+  Layer Configs: 8 configurations
+  Total experiments: 72
+
+
+
+
+
+Total experiments: 72
+
+Best test accuracy: 0.9828 (98.28%)
+Best experiment ID: 48
+
+Top 5 experiments by test accuracy:
+    experiment_id  num_layers hidden_units  learning_rate  num_epochs  \
+47             48           2   [512, 512]            0.1          50   
+38             39           2   [256, 256]            0.1          50   
+11             12           1        [256]            0.1          50   
+20             21           1        [512]            0.1          50   
+46             47           2   [512, 512]            0.1          10   
+
+    test_accuracy  
+47         0.9828  
+38         0.9814  
+11         0.9811  
+20         0.9809  
+46         0.9809  
+
+
+Effect of Number of Hidden Units:
+                 test_accuracy                         test_loss        
+                          mean     std     min     max      mean     std
+hidden_units_str                                                        
+[128, 128, 128]         0.9410  0.0467  0.8415  0.9800    0.2237  0.1986
+[128, 128]              0.9389  0.0461  0.8452  0.9795    0.2347  0.2045
+[128]                   0.9345  0.0419  0.8617  0.9778    0.2560  0.2022
+[256, 256, 256]         0.9449  0.0431  0.8537  0.9806    0.2051  0.1723
+[256, 256]              0.9426  0.0426  0.8588  0.9814    0.2170  0.1819
+[256]                   0.9365  0.0442  0.8544  0.9811    0.2483  0.2010
+[512, 512]              0.9463  0.0390  0.8725  0.9828    0.2037  0.1671
+[512]                   0.9384  0.0422  0.8617  0.9809    0.2403  0.1940
+
+
+
+Effect of Learning Rate:
+              test_accuracy                         test_loss        
+                       mean     std     min     max      mean     std
+learning_rate                                                        
+0.001                0.8931  0.0327  0.8415  0.9418    0.4320  0.1692
+0.010                0.9515  0.0187  0.9206  0.9791    0.1699  0.0691
+0.100                0.9766  0.0042  0.9663  0.9828    0.0839  0.0130
+
+
+Effect of Number of Epochs:
+           test_accuracy                         test_loss        
+                    mean     std     min     max      mean     std
+num_epochs                                                        
+5                 0.9202  0.0495  0.8415  0.9742    0.3227  0.2360
+10                0.9387  0.0370  0.8829  0.9809    0.2260  0.1503
+50                0.9623  0.0224  0.9207  0.9828    0.1371  0.0772
